@@ -235,6 +235,7 @@
                 return;
             }
 
+            const message = note;
             const cleanNumber = YOUR_WHATSAPP_NUMBER.replace(/[^0-9]/g, '');
             const url = `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
 
