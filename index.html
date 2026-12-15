@@ -235,7 +235,6 @@
                 return;
             }
 
-            const message = `جوابي على سؤالك: نعم، بحبك ❤️\n\n${note}\n\n— لانا 💌`;
             const cleanNumber = YOUR_WHATSAPP_NUMBER.replace(/[^0-9]/g, '');
             const url = `https://wa.me/${cleanNumber}?text=${encodeURIComponent(message)}`;
 
